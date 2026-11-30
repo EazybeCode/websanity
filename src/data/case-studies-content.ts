@@ -103,7 +103,7 @@ const en: CaseStudiesPageContent = {
       initials: 'BU',
       company: 'BlendUs',
       industry: 'Health tech',
-      headline: 'Saving every WhatsApp deal talk in HubSpot',
+      headline: 'Saving Every WhatsApp Deal Talk In HubSpot',
       summary:
         'A Brazilian health tech with 140+ health plan clients and 3 sellers now saves every WhatsApp deal talk in HubSpot, one clean block per day, so no history leaves when people do.',
       href: '/case-studies/blendus',
