@@ -5,6 +5,7 @@ import { getAlternates } from '@/lib/seo-helpers'
 import { getFbPneuContent, fbPneuHeadline, FBPNEU_CHAT, type FbPneuQuote } from '@/data/case-study-fb-pneu'
 import { pageDates, withPageDates, getSanityDocDates } from '@/lib/page-dates'
 import { getCaseStudy } from '@/lib/sanity-queries'
+import { VideoEmbedBlock } from '@/components/blog/VideoEmbedBlock'
 
 // The page design and copy live in code (src/data/case-study-fb-pneu.ts).
 // A PUBLISHED caseStudy doc with this slug (Sanity "Case Studies") supplies the
@@ -20,8 +21,13 @@ const SLUG = '/case-studies/fb-pneu'
 const SANITY_SLUG = 'fb-pneu'
 const SITE_URL = 'https://eazybe.com'
 const IMG = '/case-studies/fb-pneu'
-const SHARE_IMG = `${SITE_URL}${IMG}/fbpneu-tyres.webp`
 const HTML_LANG: Record<string, string> = { en: 'en', br: 'pt-BR', es: 'es', tr: 'tr' }
+// Customer story video on the Eazybe YouTube channel (same video on all locales).
+const VIDEO_ID = 'uGtrct7X_vw'
+const VIDEO_TITLE = 'They Built a Hiring CRM With Claude + WhatsApp — and Hired in a Week | F-B Pneu x Eazybe'
+const VIDEO_THUMB = `https://i.ytimg.com/vi/${VIDEO_ID}/maxresdefault.jpg`
+// Share image: the video thumbnail (1280x720), same as BMC Hyundai.
+const SHARE_IMG = VIDEO_THUMB
 
 async function baseMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
@@ -40,7 +46,7 @@ async function baseMetadata({ params }: { params: Promise<{ locale: string }> })
       title: ogTitle,
       description: ogDescription,
       siteName: 'Eazybe',
-      images: [{ url: SHARE_IMG, width: 690, height: 390, alt: 'FB Pneu puncture-proof wheelbarrow tyres' }],
+      images: [{ url: SHARE_IMG, width: 1280, height: 720, alt: 'FB Pneu × Eazybe: 4 new sales reps in one week on WhatsApp' }],
     },
     twitter: { card: 'summary_large_image', title: ogTitle, description: ogDescription, images: [SHARE_IMG] },
   }
@@ -150,6 +156,8 @@ const CSS = `
 .landing .v16-brand .fbp-hero .fbp-hero-stat:first-child .v { color: #7c98ff; }
 .landing .v16-brand .fbp-hero .fbp-hero-stat:last-child .v { color: #2ec27e; }
 .landing .v16-brand .fbp-hero .fbp-hero-stat .l { margin-top: 10px; font-size: 16px; line-height: 1.45; color: #b4b4bc; }
+.landing .v16-brand .fbp-hero .fbp-video { max-width: 880px; margin: clamp(36px, 5vw, 56px) auto 0; }
+.landing .v16-brand .fbp-hero .fbp-video figcaption { color: rgba(255,255,255,.6); }
 
 /* About */
 .fbp .fbp-about { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
@@ -387,6 +395,20 @@ export default async function FbPneuCaseStudyPage({ params }: { params: Promise<
       foundingDate: '2016',
       address: { '@type': 'PostalAddress', addressLocality: 'Canelinha', addressRegion: 'SC', addressCountry: 'BR' },
     },
+    video: { '@id': `${pageUrl}#video` },
+  }
+  const videoSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    '@id': `${pageUrl}#video`,
+    name: VIDEO_TITLE,
+    description: t.meta.description,
+    thumbnailUrl: [VIDEO_THUMB, `https://i.ytimg.com/vi/${VIDEO_ID}/hqdefault.jpg`],
+    uploadDate: '2026-12-02T01:48:32-08:00',
+    duration: 'PT1M53S',
+    // A YouTube watch page is not a media file, so no contentUrl; embedUrl is the player.
+    embedUrl: `https://www.youtube.com/embed/${VIDEO_ID}`,
+    publisher: eazybeOrg,
   }
 
   const factTones = ['dark', '', 'yellow', 'green', '', 'blue']
@@ -403,6 +425,7 @@ export default async function FbPneuCaseStudyPage({ params }: { params: Promise<
     <div className="fbp">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
 
       {/* 1. Hero: deck cover on the brand dark hero. */}
@@ -427,6 +450,9 @@ export default async function FbPneuCaseStudyPage({ params }: { params: Promise<
                 <div className="l">{s.label}</div>
               </div>
             ))}
+          </div>
+          <div className="fbp-video">
+            <VideoEmbedBlock data={{ platform: 'youtube', videoId: VIDEO_ID, title: VIDEO_TITLE }} />
           </div>
         </div>
       </section>
