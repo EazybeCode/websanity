@@ -148,7 +148,7 @@ const en: FbPneuContent = {
   meta: {
     title: 'FB Pneu Case Study - 4 New Sales Reps in a Week | Eazybe',
     description:
-      'How FB Pneu, a Brazilian tyre maker, sent 120 WhatsApp messages from its own number with Eazybe and got 48 interested reps, 14 interviews and 4 hires in one week.',
+      'How FB Pneu, a Brazilian tyre maker, sent 120 WhatsApp messages from its own number with Eazybe: 48 interested reps, 14 interviews and 4 hires in one week.',
     ogDescription:
       '120 WhatsApp messages. 48 interested reps. 14 interviews. 4 new sales reps in one week, from FB Pneu’s own number.',
   },
@@ -340,7 +340,7 @@ const br: FbPneuContent = {
   meta: {
     title: 'Case FB Pneu - 4 novos representantes em 1 semana | Eazybe',
     description:
-      'Como a FB Pneu, fabricante brasileira de pneus, enviou 120 mensagens no WhatsApp do próprio número com a Eazybe e teve 48 interessados, 14 entrevistas e 4 contratações.',
+      'A FB Pneu enviou 120 mensagens no WhatsApp do próprio número com a Eazybe: 48 representantes interessados, 14 entrevistas e 4 contratações em uma semana.',
     ogDescription:
       '120 mensagens no WhatsApp. 48 representantes interessados. 14 entrevistas. 4 novos representantes em uma semana, do próprio número da FB Pneu.',
   },
@@ -532,7 +532,7 @@ const es: FbPneuContent = {
   meta: {
     title: 'Caso FB Pneu - 4 nuevos representantes en 1 semana | Eazybe',
     description:
-      'Cómo FB Pneu, fabricante brasileño de neumáticos, envió 120 mensajes de WhatsApp desde su propio número con Eazybe y logró 48 interesados, 14 entrevistas y 4 contrataciones.',
+      'FB Pneu envió 120 mensajes de WhatsApp desde su propio número con Eazybe: 48 representantes interesados, 14 entrevistas y 4 contrataciones en una semana.',
     ogDescription:
       '120 mensajes de WhatsApp. 48 representantes interesados. 14 entrevistas. 4 nuevos representantes en una semana, desde el propio número de FB Pneu.',
   },
