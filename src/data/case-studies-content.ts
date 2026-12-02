@@ -110,6 +110,17 @@ const en: CaseStudiesPageContent = {
       country: 'Brazil',
       stat: { value: '140+', label: 'health plan clients, every chat in HubSpot' },
     },
+    {
+      initials: 'FB',
+      company: 'FB Pneu',
+      industry: 'Manufacturing',
+      headline: 'Finding 4 New Sales Reps In One Week On WhatsApp',
+      summary:
+        'A Brazilian maker of puncture-proof tyres sent 120 WhatsApp messages from its own number: 48 reps said “tell me more”, 14 interviews were booked and 4 new reps are being hired. Their own CRM was built on the Eazybe MCP.',
+      href: '/case-studies/fb-pneu',
+      country: 'Brazil',
+      stat: { value: '120 → 48', label: 'messages → interested reps in one week' },
+    },
   ],
   finalCta: {
     h2: 'Your Team Could Be The Next Story',
@@ -188,6 +199,17 @@ const br: CaseStudiesPageContent = {
       href: '/case-studies/blendus',
       country: 'Brasil',
       stat: { value: '140+', label: 'operadoras clientes, cada conversa no HubSpot' },
+    },
+    {
+      initials: 'FB',
+      company: 'FB Pneu',
+      industry: 'Indústria',
+      headline: 'Encontrando 4 novos representantes em uma semana no WhatsApp',
+      summary:
+        'Uma fabricante brasileira de pneus antifuro enviou 120 mensagens no WhatsApp pelo próprio número: 48 representantes disseram “quero saber mais”, 14 entrevistas foram agendadas e 4 novos representantes estão sendo contratados. O CRM próprio foi feito sobre o MCP da Eazybe.',
+      href: '/case-studies/fb-pneu',
+      country: 'Brasil',
+      stat: { value: '120 → 48', label: 'mensagens → interessados em uma semana' },
     },
   ],
   finalCta: {
@@ -268,6 +290,17 @@ const es: CaseStudiesPageContent = {
       country: 'Brasil',
       stat: { value: '140+', label: 'aseguradoras clientes, cada chat en HubSpot' },
     },
+    {
+      initials: 'FB',
+      company: 'FB Pneu',
+      industry: 'Industria',
+      headline: 'Encontrando 4 nuevos representantes en una semana por WhatsApp',
+      summary:
+        'Un fabricante brasileño de neumáticos antipinchazos envió 120 mensajes de WhatsApp desde su propio número: 48 representantes dijeron “quiero saber más”, se agendaron 14 entrevistas y 4 nuevos representantes están en contratación. Su CRM propio se construyó sobre el MCP de Eazybe.',
+      href: '/case-studies/fb-pneu',
+      country: 'Brasil',
+      stat: { value: '120 → 48', label: 'mensajes → interesados en una semana' },
+    },
   ],
   finalCta: {
     h2: 'Tu equipo puede ser la próxima historia',
@@ -346,6 +379,17 @@ const tr: CaseStudiesPageContent = {
       href: '/case-studies/blendus',
       country: 'Brezilya',
       stat: { value: '140+', label: "sağlık sigortası müşterisi, her sohbet HubSpot'ta" },
+    },
+    {
+      initials: 'FB',
+      company: 'FB Pneu',
+      industry: 'Üretim',
+      headline: "WhatsApp'ta bir haftada 4 yeni satış temsilcisi bulmak",
+      summary:
+        "Brezilyalı bir patlamaz lastik üreticisi kendi numarasından 120 WhatsApp mesajı gönderdi: 48 temsilci “daha fazla bilgi” dedi, 14 mülakat ayarlandı ve 4 yeni temsilci işe alınıyor. Kendi CRM'leri Eazybe MCP üzerine kuruldu.",
+      href: '/case-studies/fb-pneu',
+      country: 'Brezilya',
+      stat: { value: '120 → 48', label: 'mesaj → bir haftada ilgilenen temsilci' },
     },
   ],
   finalCta: {
