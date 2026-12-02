@@ -115,6 +115,16 @@ const CSS = `
 .landing .v16-brand .cs-feat-p { margin: 0 0 28px; font-size: 16px; line-height: 1.65; color: #5a5c64; }
 .landing .v16-brand .cs-feat-cta span { display: inline-block; transition: transform .18s ease; }
 .landing .v16-brand .cs-feat:hover .cs-feat-cta span { transform: translateX(4px); }
+/* With a Sanity featured image (1200×630, as Studio asks): keep the dark panel,
+   show the whole image framed inside it (never cropped, nothing drawn on it),
+   and put the stat underneath. */
+.landing .v16-brand .cs-feat.has-img .cs-feat-media { display: flex; flex-direction: column; justify-content: center; gap: 26px; min-height: 0; padding: clamp(22px, 3vw, 36px); }
+.landing .v16-brand .cs-feat.has-img .cs-feat-media::after { display: none; }
+.landing .v16-brand .cs-feat.has-img .cs-feat-media img { position: relative; inset: auto; height: auto; aspect-ratio: 1200 / 630; border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12); box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.7), 0 0 40px -12px rgba(43, 89, 255, 0.55); }
+.landing .v16-brand .cs-feat.has-img:hover .cs-feat-media img { transform: scale(1.02); }
+.landing .v16-brand .cs-feat.has-img .cs-feat-stat { position: static; }
+.landing .v16-brand .cs-feat.has-img .cs-feat-stat b { font-size: clamp(40px, 4.4vw, 56px); }
 @media (max-width: 860px) {
   .landing .v16-brand .cs-feat { grid-template-columns: 1fr; }
   .landing .v16-brand .cs-feat-media { min-height: 280px; }
@@ -296,13 +306,14 @@ export default async function CaseStudiesPage({
             const over = cms[slugOf(c)]
             const href = locale === 'en' ? c.href! : `/${locale}${c.href}`
             const company = over?.company || c.company
+            const img = over?.featuredImageUrl
             return (
-              <article className="cs-feat reveal" aria-labelledby="cs-feat-title">
+              <article className={`cs-feat reveal${img ? ' has-img' : ''}`} aria-labelledby="cs-feat-title">
                 <a className="cs-feat-media" href={href} tabIndex={-1} aria-hidden="true">
-                  {over?.featuredImageUrl && (
-                    <img src={`${over.featuredImageUrl}?w=1200&h=860&fit=crop&auto=format`} alt="" width={1200} height={860} />
+                  {img && (
+                    <img src={`${img}?w=1200&h=630&fit=crop&auto=format`} alt="" width={1200} height={630} />
                   )}
-                  {c.country && <span className="cs-country">{c.country}</span>}
+                  {!img && c.country && <span className="cs-country">{c.country}</span>}
                   {c.stat && (
                     <span className="cs-feat-stat">
                       <b>{c.stat.value}</b>
