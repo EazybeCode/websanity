@@ -121,6 +121,17 @@ const en: CaseStudiesPageContent = {
       country: 'Brazil',
       stat: { value: '120 → 48', label: 'messages → interested reps in one week' },
     },
+    {
+      initials: 'JH',
+      company: 'Jet HR',
+      industry: "HR tech",
+      headline: "Answering WhatsApp Leads In Seconds With Their Own AI Agents",
+      summary:
+        "An Italian HR and payroll software company runs its own AI agents on its sellers’ WhatsApp numbers through Eazybe coexistence and webhooks. 45 licences live today, 100 planned by mid-2027.",
+      href: '/case-studies/jet-hr',
+      country: "Italy",
+      stat: { value: "2–4 min → <30 s", label: "first reply time · pilot goal" },
+    },
   ],
   finalCta: {
     h2: 'Your Team Could Be The Next Story',
@@ -210,6 +221,17 @@ const br: CaseStudiesPageContent = {
       href: '/case-studies/fb-pneu',
       country: 'Brasil',
       stat: { value: '120 → 48', label: 'mensagens → interessados em uma semana' },
+    },
+    {
+      initials: 'JH',
+      company: 'Jet HR',
+      industry: "HR tech",
+      headline: "Respondendo leads do WhatsApp em segundos com agentes de IA próprios",
+      summary:
+        "Um software italiano de RH e folha roda os próprios agentes de IA nos números de WhatsApp dos vendedores, via coexistence e webhooks da Eazybe. 45 licenças ativas hoje, 100 previstas até meados de 2027.",
+      href: '/case-studies/jet-hr',
+      country: "Itália",
+      stat: { value: "2–4 min → <30 s", label: "tempo da primeira resposta · meta do piloto" },
     },
   ],
   finalCta: {
@@ -301,6 +323,17 @@ const es: CaseStudiesPageContent = {
       country: 'Brasil',
       stat: { value: '120 → 48', label: 'mensajes → interesados en una semana' },
     },
+    {
+      initials: 'JH',
+      company: 'Jet HR',
+      industry: "HR tech",
+      headline: "Respondiendo leads de WhatsApp en segundos con sus propios agentes de IA",
+      summary:
+        "Un software italiano de RR. HH. y nómina usa sus propios agentes de IA en los números de WhatsApp de sus comerciales, con coexistence y webhooks de Eazybe. 45 licencias activas hoy, 100 previstas para mediados de 2027.",
+      href: '/case-studies/jet-hr',
+      country: "Italia",
+      stat: { value: "2–4 min → <30 s", label: "tiempo de primera respuesta · meta del piloto" },
+    },
   ],
   finalCta: {
     h2: 'Tu equipo puede ser la próxima historia',
@@ -390,6 +423,17 @@ const tr: CaseStudiesPageContent = {
       href: '/case-studies/fb-pneu',
       country: 'Brezilya',
       stat: { value: '120 → 48', label: 'mesaj → bir haftada ilgilenen temsilci' },
+    },
+    {
+      initials: 'JH',
+      company: 'Jet HR',
+      industry: "İK teknolojisi",
+      headline: "Kendi yapay zekâ ajanlarıyla WhatsApp lead'lerine saniyeler içinde yanıt",
+      summary:
+        "İtalyan bir İK ve bordro yazılımı, kendi yapay zekâ ajanlarını Eazybe coexistence ve webhook'larıyla satış temsilcilerinin WhatsApp numaralarında çalıştırıyor. Bugün 45 lisans aktif, 2027 ortasına kadar 100 planlanıyor.",
+      href: '/case-studies/jet-hr',
+      country: "İtalya",
+      stat: { value: "2–4 dk → <30 sn", label: "ilk yanıt süresi · pilot hedefi" },
     },
   ],
   finalCta: {

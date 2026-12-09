@@ -157,6 +157,7 @@ export async function getSitemapTree(locale: string): Promise<SitemapNode[]> {
             { label: 'ITECSUR', href: url('/case-studies/itecsur') },
             { label: 'BlendUs', href: url('/case-studies/blendus') },
             { label: 'FB Pneu', href: url('/case-studies/fb-pneu') },
+            { label: 'Jet HR', href: url('/case-studies/jet-hr') },
           ],
         },
         { label: t('helpCenter'), href: 'https://help.eazybe.com/introduction' },

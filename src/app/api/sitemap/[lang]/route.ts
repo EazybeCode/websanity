@@ -185,6 +185,7 @@ async function generateSitemapForLocale(lang: string): Promise<string> {
     { path: '/case-studies/itecsur', changefreq: 'monthly', priority: 0.7 },
     { path: '/case-studies/blendus', changefreq: 'monthly', priority: 0.7 },
     { path: '/case-studies/fb-pneu', changefreq: 'monthly', priority: 0.7 },
+    { path: '/case-studies/jet-hr', changefreq: 'monthly', priority: 0.7 },
     { path: '/become-our-partner', changefreq: 'monthly', priority: 0.7 },
     { path: '/blog/authors', changefreq: 'monthly', priority: 0.6 },
     // /msa, /privacy and /terms are noindex, so they stay out of the sitemap

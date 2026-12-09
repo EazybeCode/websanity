@@ -1,7 +1,7 @@
 {
   "/": {
     "published": "2026-03-14T12:16:03Z",
-    "modified": "2026-12-02T10:40:31Z"
+    "modified": "2026-12-09T10:22:49Z"
   },
   "/pricing": {
     "published": "2026-03-17T09:28:23Z",
@@ -61,7 +61,7 @@
   },
   "/blog": {
     "published": "2026-03-17T09:28:23Z",
-    "modified": "2026-12-02T10:40:31Z"
+    "modified": "2026-12-09T10:22:49Z"
   },
   "/blog/authors": {
     "published": "2026-04-08T13:21:34Z",
@@ -109,7 +109,7 @@
   },
   "/case-studies": {
     "published": "2026-08-29T18:20:17Z",
-    "modified": "2026-12-02T17:02:24Z"
+    "modified": "2026-12-09T10:22:49Z"
   },
   "/case-studies/lokmaxltda": {
     "published": "2026-08-29T18:20:17Z",
@@ -130,6 +130,10 @@
   "/case-studies/fb-pneu": {
     "published": "2026-12-02T10:40:31Z",
     "modified": "2026-12-02T10:55:34Z"
+  },
+  "/case-studies/jet-hr": {
+    "published": "2026-12-09T10:22:49Z",
+    "modified": "2026-12-09T10:22:49Z"
   },
   "/become-our-partner": {
     "published": "2026-03-17T09:28:23Z",
@@ -165,7 +169,7 @@
   },
   "/sitemap": {
     "published": "2026-06-10T08:21:49Z",
-    "modified": "2026-12-02T10:40:31Z"
+    "modified": "2026-12-09T10:22:49Z"
   },
   "/msa": {
     "published": "2026-03-17T09:28:23Z",

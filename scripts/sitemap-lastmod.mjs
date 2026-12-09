@@ -49,6 +49,7 @@ const ROUTES = {
   '/case-studies/itecsur': `${APP}/(site)/case-studies/itecsur/page.tsx`,
   '/case-studies/blendus': `${APP}/(site)/case-studies/blendus/page.tsx`,
   '/case-studies/fb-pneu': `${APP}/(site)/case-studies/fb-pneu/page.tsx`,
+  '/case-studies/jet-hr': `${APP}/(site)/case-studies/jet-hr/page.tsx`,
   '/become-our-partner': `${APP}/(site)/become-our-partner/page.tsx`,
   '/whatsapp-pricing-calculator': `${APP}/(site)/whatsapp-pricing-calculator/page.tsx`,
   '/integration-page': `${APP}/(site)/[slug]/page.tsx`,
