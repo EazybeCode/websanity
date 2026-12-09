@@ -5,6 +5,7 @@ import { getAlternates } from '@/lib/seo-helpers'
 import { getJetHrContent, jetHrHeadline, JETHR_CHAT, type JetHrQuote } from '@/data/case-study-jet-hr'
 import { pageDates, withPageDates, getSanityDocDates } from '@/lib/page-dates'
 import { getCaseStudy } from '@/lib/sanity-queries'
+import { VideoEmbedBlock } from '@/components/blog/VideoEmbedBlock'
 
 // The page design and copy live in code (src/data/case-study-jet-hr.ts).
 // A PUBLISHED caseStudy doc with this slug (Sanity 'Case Studies') supplies the
@@ -20,7 +21,12 @@ const SLUG = '/case-studies/jet-hr'
 const SANITY_SLUG = 'jet-hr'
 const SITE_URL = 'https://eazybe.com'
 const IMG = '/case-studies/jet-hr'
-const SHARE_IMG = `${SITE_URL}${IMG}/scene-ai-reply.webp`
+// Customer story video on the Eazybe YouTube channel (same video on all locales).
+const VIDEO_ID = 'XQ77pb0BPEE'
+const VIDEO_TITLE = '45 Sellers Stopped Replying Manually — Now AI Does It From Their Own Number | Jet HR × Eazybe'
+const VIDEO_THUMB = `https://i.ytimg.com/vi/${VIDEO_ID}/maxresdefault.jpg`
+// Share image: the video thumbnail (1280x720), same as FB Pneu and BMC Hyundai.
+const SHARE_IMG = VIDEO_THUMB
 const HTML_LANG: Record<string, string> = { en: 'en', br: 'pt-BR', es: 'es', tr: 'tr' }
 
 async function baseMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -40,7 +46,7 @@ async function baseMetadata({ params }: { params: Promise<{ locale: string }> })
       title: ogTitle,
       description: ogDescription,
       siteName: 'Eazybe',
-      images: [{ url: SHARE_IMG, width: 1600, height: 900, alt: 'Jet HR × Eazybe: AI agents answer WhatsApp leads from the seller’s own number' }],
+      images: [{ url: SHARE_IMG, width: 1280, height: 720, alt: 'Jet HR × Eazybe: AI agents answer WhatsApp leads from the seller’s own number' }],
     },
     twitter: { card: 'summary_large_image', title: ogTitle, description: ogDescription, images: [SHARE_IMG] },
   }
@@ -149,6 +155,8 @@ const CSS = `
 .landing .v16-brand .jhr-hero .jhr-hero-stat .v { font-family: 'Geist Mono', ui-monospace, monospace; font-size: clamp(30px, 3vw, 40px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; color: #ffffff; }
 .landing .v16-brand .jhr-hero .jhr-hero-stat:first-child .v { color: #7c98ff; }
 .landing .v16-brand .jhr-hero .jhr-hero-stat:last-child .v { color: #2ec27e; }
+.landing .v16-brand .jhr-hero .jhr-video { max-width: 880px; margin: clamp(36px, 5vw, 56px) auto 0; }
+.landing .v16-brand .jhr-hero .jhr-video figcaption { color: rgba(255,255,255,.6); }
 .landing .v16-brand .jhr-hero .jhr-hero-stat .l { margin-top: 10px; font-size: 16px; line-height: 1.45; color: #b4b4bc; }
 .landing .v16-brand .jhr-hero .jhr-video { max-width: 880px; margin: clamp(36px, 5vw, 56px) auto 0; }
 .landing .v16-brand .jhr-hero .jhr-video figcaption { color: rgba(255,255,255,.6); }
@@ -477,6 +485,20 @@ export default async function JetHrCaseStudyPage({ params }: { params: Promise<{
       ],
       address: { '@type': 'PostalAddress', addressLocality: 'Milan', addressCountry: 'IT' },
     },
+    video: { '@id': `${pageUrl}#video` },
+  }
+  const videoSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    '@id': `${pageUrl}#video`,
+    name: VIDEO_TITLE,
+    description: t.meta.description,
+    thumbnailUrl: [VIDEO_THUMB, `https://i.ytimg.com/vi/${VIDEO_ID}/hqdefault.jpg`],
+    uploadDate: '2026-12-09T01:38:33-08:00',
+    duration: 'PT2M2S',
+    // A YouTube watch page is not a media file, so no contentUrl; embedUrl is the player.
+    embedUrl: `https://www.youtube.com/embed/${VIDEO_ID}`,
+    publisher: eazybeOrg,
   }
 
   const factTones = ['dark', '', 'blue', '', 'yellow', 'green', 'dark', '', 'blue']
@@ -491,6 +513,7 @@ export default async function JetHrCaseStudyPage({ params }: { params: Promise<{
     <div className="jhr">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
 
       {/* 1. Hero: deck cover on the brand dark hero. */}
@@ -515,6 +538,9 @@ export default async function JetHrCaseStudyPage({ params }: { params: Promise<{
                 <div className="l">{s.label}</div>
               </div>
             ))}
+          </div>
+          <div className="jhr-video">
+            <VideoEmbedBlock data={{ platform: 'youtube', videoId: VIDEO_ID, title: VIDEO_TITLE }} />
           </div>
         </div>
       </section>
