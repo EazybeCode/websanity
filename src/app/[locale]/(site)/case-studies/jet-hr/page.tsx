@@ -392,7 +392,12 @@ const CSS = `
 
 /* Plan 2027 */
 .jhr .jhr-plan-photo { margin-top: 40px; aspect-ratio: 1600 / 695; }
-.jhr .jhr-plan { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 20px; margin-top: 20px; align-items: center; }
+.jhr .jhr-plan { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px; margin-top: 20px; align-items: stretch; }
+.jhr .jhr-plan-side { display: grid; gap: 16px; align-content: stretch; }
+.jhr .jhr-plan-side .jhr-card { display: flex; flex-direction: column; justify-content: center; }
+.jhr .jhr-plan-side .jhr-v { font-size: clamp(34px, 4vw, 52px); }
+.jhr .jhr-plan-side .jhr-card.dark .jhr-v { color: #fff; }
+.jhr .jhr-plan-side .jhr-card.dark { border-color: #3B5BFF; box-shadow: 0 0 34px -10px rgba(59,91,255,.6); }
 .jhr .jhr-plan-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid #E3E7F0; }
 .jhr .jhr-plan-table th { padding: 14px 16px; text-align: left; background: #F2F4FA; font-family: var(--f-mono); font-size: 11.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
 .jhr .jhr-plan-table td { padding: 14px 16px; border-top: 1px solid #EEF0F4; font-size: 15px; color: var(--ink); }
@@ -759,7 +764,7 @@ export default async function JetHrCaseStudyPage({ params }: { params: Promise<{
         <div className="container">
           <div className="jhr-center">
             <div className="jhr-tag">{t.plan.tag}</div>
-            <h2 className="jhr-h2">{t.plan.h2Lead} <span className="jhr-hl">{t.plan.h2Highlight}</span></h2>
+            <h2 className="jhr-h2">{t.plan.h2Lead}<br /><span className="jhr-hl">{t.plan.h2Highlight}</span></h2>
           </div>
           <div className="jhr-photo jhr-plan-photo">
             <img src={`${IMG}/scene-team.webp`} alt={t.plan.photoAlt} width={1600} height={695} loading="lazy" />
@@ -773,7 +778,15 @@ export default async function JetHrCaseStudyPage({ params }: { params: Promise<{
                 {t.plan.rows.map((r) => <tr key={r.team}><td>{r.team}</td><td>{r.today}</td><td className="p">{r.plan}</td></tr>)}
               </tbody>
             </table>
-            {t.quotesApproved && <Quote q={t.plan.quote} lang="en" />}
+            <div className="jhr-plan-side">
+              {t.plan.summary.map((s, i) => (
+                <div key={s.value} className={`jhr-card ${i === 0 ? 'blue' : 'dark'}`}>
+                  <div className={`jhr-v ${i === 0 ? 'blue' : ''}`} style={{ marginTop: 0 }}>{s.value}</div>
+                  <div className="jhr-n">{s.label}</div>
+                </div>
+              ))}
+              {t.quotesApproved && <Quote q={t.plan.quote} lang="en" />}
+            </div>
           </div>
           <div className="jhr-src">{t.plan.source}</div>
         </div>

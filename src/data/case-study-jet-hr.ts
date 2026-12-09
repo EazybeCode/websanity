@@ -122,6 +122,7 @@ export interface JetHrContent {
     teamLabel: string
     todayLabel: string
     planLabel: string
+    summary: Stat[]
     rows: { team: string; today: string; plan: string }[]
     source: string
   }
@@ -301,6 +302,10 @@ const en: JetHrContent = {
     teamLabel: 'Team',
     todayLabel: 'Today',
     planLabel: '2027 plan',
+    summary: [
+      { value: '15 → 41', label: 'full-cycle sellers, today vs the 2027 plan' },
+      { value: '45 → 100', label: 'Eazybe licences by mid-2027' },
+    ],
     rows: [
       { team: 'Inbound full cycle', today: '5', plan: '10' },
       { team: 'Low-intent full cycle', today: '5', plan: '15' },
@@ -503,6 +508,10 @@ const br: JetHrContent = {
     teamLabel: 'Equipe',
     todayLabel: 'Hoje',
     planLabel: 'Plano 2027',
+    summary: [
+      { value: '15 → 41', label: 'vendedores de ciclo completo, hoje vs plano 2027' },
+      { value: '45 → 100', label: 'licenças da Eazybe até meados de 2027' },
+    ],
     rows: [
       { team: 'Inbound ciclo completo', today: '5', plan: '10' },
       { team: 'Baixa intenção ciclo completo', today: '5', plan: '15' },
@@ -705,6 +714,10 @@ const es: JetHrContent = {
     teamLabel: 'Equipo',
     todayLabel: 'Hoy',
     planLabel: 'Plan 2027',
+    summary: [
+      { value: '15 → 41', label: 'comerciales de ciclo completo, hoy vs el plan 2027' },
+      { value: '45 → 100', label: 'licencias de Eazybe a mediados de 2027' },
+    ],
     rows: [
       { team: 'Inbound ciclo completo', today: '5', plan: '10' },
       { team: 'Baja intención ciclo completo', today: '5', plan: '15' },
@@ -907,6 +920,10 @@ const tr: JetHrContent = {
     teamLabel: 'Ekip',
     todayLabel: 'Bugün',
     planLabel: '2027 planı',
+    summary: [
+      { value: '15 → 41', label: 'tam döngü temsilci, bugün ve 2027 planı' },
+      { value: '45 → 100', label: '2027 ortasına kadar Eazybe lisansı' },
+    ],
     rows: [
       { team: 'Inbound tam döngü', today: '5', plan: '10' },
       { team: 'Düşük niyet tam döngü', today: '5', plan: '15' },
