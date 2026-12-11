@@ -156,7 +156,7 @@ const QUOTE = '“Meu principal canal de vendas hoje é o WhatsApp. Todos os meu
 
 const en: LokmaxContent = {
   meta: {
-    title: 'Lokmax Case Study - WhatsApp Chats Synced to HubSpot | Eazybe',
+    title: 'Lokmax Case Study - WhatsApp Chats in HubSpot | Eazybe',
     description:
       'How Lokmax, a Brazilian construction machine rental company, stopped copying WhatsApp chats into HubSpot: 11 users, 3 teams, every chat synced in 3–5 minutes.',
     ogDescription:
@@ -350,7 +350,7 @@ const br: LokmaxContent = {
   meta: {
     title: 'Case Lokmax - Conversas do WhatsApp no HubSpot | Eazybe',
     description:
-      'Como a Lokmax, locadora de máquinas para obras, parou de copiar conversas do WhatsApp para o HubSpot: 11 usuários, 3 equipes e cada conversa sincronizada em 3–5 min.',
+      'Como a Lokmax, locadora de máquinas para obras, parou de copiar conversas do WhatsApp para o HubSpot: 11 usuários, 3 equipes e sync em 3–5 min.',
     ogDescription:
       'Os vendedores da Lokmax seguem usando o app do WhatsApp em campo. Cada conversa chega ao HubSpot sozinha, em 3 a 5 minutos.',
   },
@@ -542,7 +542,7 @@ const es: LokmaxContent = {
   meta: {
     title: 'Caso Lokmax - Chats de WhatsApp en HubSpot | Eazybe',
     description:
-      'Cómo Lokmax, empresa brasileña de alquiler de maquinaria de obra, dejó de copiar chats de WhatsApp a HubSpot: 11 usuarios, 3 equipos y cada chat sincronizado en 3–5 min.',
+      'Cómo Lokmax, alquiler de maquinaria de obra en Brasil, dejó de copiar chats de WhatsApp a HubSpot: 11 usuarios, 3 equipos y cada chat sincronizado en 3–5 min.',
     ogDescription:
       'Los comerciales de Lokmax siguen usando la app de WhatsApp en campo. Cada chat llega solo a HubSpot, en 3 a 5 minutos.',
   },
