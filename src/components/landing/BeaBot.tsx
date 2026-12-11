@@ -5,6 +5,7 @@ import { X } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { LeadGenerationForm } from '@/components/lead/LeadGenerationForm'
 import { useTrialModal } from '@/providers/TrialModalProvider'
+import { SIGNUP_URL } from '@/utils/openChromeExtensionStore'
 
 export function BeaBot() {
   const t = useTranslations('landingV3.beaForm')
@@ -157,7 +158,7 @@ export function BeaBot() {
             <h3>{t('headTitle')} <em>{t('headTitleEm')}</em></h3>
             <p>{t('headSubtitle')}</p>
           </div>
-          <LeadGenerationForm />
+          <LeadGenerationForm redirectAfterSubmit={SIGNUP_URL} />
         </div>
       )}
     </>

@@ -37,9 +37,13 @@ interface FormErrors {
 
 interface LeadGenerationFormProps {
   onCalendlyShow?: (isShowing: boolean) => void
+  /** When set, a submitted form sends the visitor to this URL (same tab)
+   *  instead of showing the demo-booking picker. Bea's corner form uses it
+   *  to send leads to the web app sign-up. */
+  redirectAfterSubmit?: string
 }
 
-export const LeadGenerationForm: React.FC<LeadGenerationFormProps> = ({ onCalendlyShow }) => {
+export const LeadGenerationForm: React.FC<LeadGenerationFormProps> = ({ onCalendlyShow, redirectAfterSubmit }) => {
   const t = useTranslations()
   const locale = useLocale()
   const [formData, setFormData] = useState<FormData>({
@@ -163,11 +167,19 @@ export const LeadGenerationForm: React.FC<LeadGenerationFormProps> = ({ onCalend
         ;(window as any).gtag?.('event', `steal_roadmap_submit_${locale}`)
       }
 
+      if (redirectAfterSubmit) {
+        window.location.assign(redirectAfterSubmit)
+        return
+      }
       // Lead captured — swap the form for the in-place Calendly picker so
       // the visitor books the demo without leaving the corner form.
       setIsSuccess(true)
     } catch (error) {
       console.error('Error submitting form:', error)
+      if (redirectAfterSubmit) {
+        window.location.assign(redirectAfterSubmit)
+        return
+      }
       setIsSuccess(true)
     } finally {
       setIsSubmitting(false)
