@@ -100,13 +100,55 @@ const readRefusedPermissions = async (response: Response): Promise<MissingHubspo
   )
 }
 
+interface ExtensionRuntime {
+  lastError?: unknown
+  sendMessage: (extensionId: string, message: unknown, callback: (response: unknown) => void) => void
+}
+
+const EXTENSION_REPLY_TIMEOUT_MS = 2500
+
+/**
+ * @function askExtensionToShowRefusal
+ * @description Asks the installed extension to show the refused connect itself. Only builds that know
+ * the message answer with success; older builds reject it or stay silent, and the page then shows the error.
+ * @param {string | undefined} extensionId - Extension that started this connect.
+ * @returns {Promise<boolean>} Whether an extension took over showing the error.
+ */
+const askExtensionToShowRefusal = (extensionId?: string): Promise<boolean> => new Promise((resolve) => {
+  const runtime = (window as unknown as { chrome?: { runtime?: ExtensionRuntime } }).chrome?.runtime
+  const ids = [extensionId, EXTENSION_ID_PRODUCTION, EXTENSION_ID_LEGACY_PRODUCTION]
+    .filter((id, index, arr): id is string => Boolean(id) && arr.indexOf(id) === index)
+  if (!runtime || !ids.length) return resolve(false)
+
+  let pending = ids.length
+  const timer = setTimeout(() => resolve(false), EXTENSION_REPLY_TIMEOUT_MS)
+  const answered = (accepted: boolean) => {
+    pending -= 1
+    if (!accepted && pending > 0) return
+    clearTimeout(timer)
+    resolve(accepted)
+  }
+  ids.forEach((id) => {
+    try {
+      runtime.sendMessage(id, { key: "HUBSPOT_CONNECT_REFUSED" }, (response) => {
+        // Reading lastError marks an uninstalled or older extension as handled instead of logging an error.
+        const failed = Boolean(runtime.lastError)
+        answered(!failed && typeof response === "object" && response !== null && (response as { success?: unknown }).success === true)
+      })
+    } catch {
+      answered(false)
+    }
+  })
+})
+
 /**
  * @function getBearerToken
  * @description Exchanges the HubSpot code through the backend and tells the extension HubSpot is connected.
- * When the backend refuses the grant for missing permissions, the extension is asked to re-read the
- * permission status instead and the missing permissions are returned so the page can ask for a retry.
+ * When the backend refuses the grant for missing permissions, the extension shows the error and this tab
+ * closes. An extension build that cannot show it is asked to re-read the permission status instead, and
+ * the missing permissions are returned so the page can show the error and ask for a retry.
  * @param {string} authCode - HubSpot authorization code.
- * @returns {Promise<MissingHubspotPermission[] | null>} Missing permissions when the connect was refused, else null.
+ * @returns {Promise<MissingHubspotPermission[] | null>} Missing permissions when the page must show the refusal, else null.
  */
 const getBearerToken = async (authCode: string): Promise<MissingHubspotPermission[] | null> => {
   const workspaceId = localStorage.getItem("workspaceId")
@@ -136,6 +178,10 @@ const getBearerToken = async (authCode: string): Promise<MissingHubspotPermissio
     const refused = await readRefusedPermissions(response)
     if (refused) {
       const extensionId = localStorage.getItem("extensionId")
+      if (await askExtensionToShowRefusal(extensionId || undefined)) {
+        setTimeout(() => { window.close() }, 1000)
+        return null
+      }
       sendMessageToChromeExtension(true, 500, extensionId || undefined, "GET_HUBSPOT_PERMISSIONS")
       return refused
     }
