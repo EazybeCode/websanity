@@ -13,7 +13,7 @@ export const fallbackSections = [
     subheadline:
       'AI agents that qualify leads, detect cold deals, automate follow-ups, and sync every conversation to your CRM — all inside WhatsApp Web.',
     socialProof: 'Trusted by 2,000+ sales teams worldwide',
-    primaryCta: { label: 'Install for Free', url: '#' },
+    primaryCta: { label: 'Start Free', url: '#' },
     secondaryCta: { label: 'Book a Demo', url: '#' },
   },
   {

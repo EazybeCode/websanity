@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { useTranslations, useLocale } from 'next-intl'
-import { INSTALL_REDIRECT_URL } from '@/utils/openChromeExtensionStore'
+import { SIGNUP_URL } from '@/utils/openChromeExtensionStore'
 import { useTrialModal } from '@/providers/TrialModalProvider'
 import { McpLaunchBanner } from './McpLaunchBanner'
 
@@ -672,7 +672,7 @@ export function Nav() {
           className="btn btn-ghost"
         >{t('bookDemo')}</a>
         <a
-          href={INSTALL_REDIRECT_URL}
+          href={SIGNUP_URL}
           onClick={(e) => {
             e.preventDefault()
             openModal('trial')
@@ -868,7 +868,7 @@ export function Nav() {
               className="btn btn-ghost"
             >{t('bookDemo')}</a>
             <a
-              href={INSTALL_REDIRECT_URL}
+              href={SIGNUP_URL}
               className="btn btn-primary hide-on-mobile-cta"
               onClick={(e) => {
                 e.preventDefault()

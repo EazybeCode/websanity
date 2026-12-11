@@ -94,12 +94,14 @@ const getLegalLinks = (locale: string): FooterLink[] => {
     privacy: { en: 'Privacy Policy', br: 'Política de Privacidade', es: 'Política de Privacidad', tr: 'Gizlilik Politikası' },
     terms: { en: 'Terms of Service', br: 'Termos de Serviço', es: 'Términos del Servicio', tr: 'Hizmet Şartları' },
     msa: { en: 'MSA', br: 'MSA', es: 'MSA', tr: 'MSA' },
+    dpa: { en: 'DPA', br: 'DPA', es: 'DPA', tr: 'DPA' },
   }
   const pick = (key: string) => labels[key][locale] || labels[key].en
   return [
     { label: pick('privacy'), href: '/privacy' },
     { label: pick('terms'), href: '/terms' },
     { label: pick('msa'), href: '/msa' },
+    { label: pick('dpa'), href: '/dpa' },
   ]
 }
 

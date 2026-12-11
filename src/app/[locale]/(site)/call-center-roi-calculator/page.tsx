@@ -17,8 +17,8 @@ export function generateStaticParams() {
 const SITE_URL = 'https://eazybe.com'
 const PATH = '/call-center-roi-calculator'
 // Same listing + UTM as the other calling pages.
-const CHROME_STORE_URL =
-  'https://chromewebstore.google.com/detail/whatsapp-ai-agents-with-c/aihpfgoknheimieofcfjiobnmddldjeb?utm_medium=Organic&utm_source=website&utm_campaign=eazybe%20workspace'
+const SIGNUP_URL =
+  'https://app.eazybe.com/signin?utm_medium=Organic&utm_source=Workspace%20Signup&utm_campaign=Website'
 const DEMO_URL = 'https://eazybe.info/demono'
 const PAGE_DATES = pageDates({ page: PATH })
 const LANG: Record<string, string> = { en: 'en-US', es: 'es', br: 'pt-BR', tr: 'tr' }
@@ -295,7 +295,7 @@ export default async function CallCenterRoiCalculatorPage({ params }: { params: 
           <h2>{t.finalCta.h2} <em>{t.finalCta.h2Em}</em></h2>
           <p className="sub">{t.finalCta.body}</p>
           <div className="ctas">
-            <a href={CHROME_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">{t.finalCta.primary}</a>
+            <a href={SIGNUP_URL} className="btn btn-primary btn-lg">{t.finalCta.primary}</a>
             <a href={DEMO_URL} className="btn btn-outline btn-lg">{t.finalCta.secondary}</a>
           </div>
         </div>

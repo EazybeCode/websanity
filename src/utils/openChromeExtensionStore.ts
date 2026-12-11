@@ -15,6 +15,10 @@ export const CHROME_STORE_WEBSITE_FORM_URL = `${CHROME_STORE_BASE_URL}?utm_mediu
 // can still use it as the URL template for extracting UTM params.)
 export const INSTALL_REDIRECT_URL = "https://eazybe.info/6c2a82"
 
+// Dec 2026: every "Start Free" CTA sends visitors straight to the web app's
+// sign-in/sign-up page (no lead-capture popup, no Chrome extension).
+export const SIGNUP_URL = "https://app.eazybe.com/signin?utm_medium=Organic&utm_source=Workspace%20Signup&utm_campaign=Website"
+
 const TRACKING_PARAM_PREFIXES = ["utm_"]
 const TRACKING_PARAM_NAMES = ["gclid", "fbclid", "li_fat_id"]
 const ATTRIBUTION_STORAGE_KEY = "eazybe_attribution_params"

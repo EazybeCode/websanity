@@ -88,10 +88,10 @@ export default async function IntegrationsIndexPage({
   // instead of Sanity's older "Start Free Trial / Compare Integrations".
   // Per-locale strings mirror messages/{locale}.json `cta.*` values.
   const heroCtaLabels: Record<string, { install: string; demo: string }> = {
-    en: { install: 'Install for Free', demo: 'Book a Demo' },
-    es: { install: 'Instalar Gratis', demo: 'Reservar Demo' },
-    br: { install: 'Instalar Grátis', demo: 'Agendar Demo' },
-    tr: { install: 'Ücretsiz Yükle', demo: 'Demo Rezervasyonu Yap' },
+    en: { install: 'Start Free', demo: 'Book a Demo' },
+    es: { install: 'Empieza Gratis', demo: 'Reservar Demo' },
+    br: { install: 'Comece Grátis', demo: 'Agendar Demo' },
+    tr: { install: 'Ücretsiz Başla', demo: 'Demo Rezervasyonu Yap' },
   }
   const labels = heroCtaLabels[locale] || heroCtaLabels.en
 

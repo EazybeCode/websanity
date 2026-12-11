@@ -21,8 +21,8 @@ import type { PageDateInfo } from '@/lib/page-dates'
 import { VideoEmbedBlock } from '@/components/blog/VideoEmbedBlock'
 
 const SITE_URL = 'https://eazybe.com'
-const CHROME_STORE_URL =
-  'https://chromewebstore.google.com/detail/whatsapp-ai-agents-with-c/aihpfgoknheimieofcfjiobnmddldjeb?utm_medium=Organic&utm_source=website&utm_campaign=eazybe%20workspace'
+const SIGNUP_URL =
+  'https://app.eazybe.com/signin?utm_medium=Organic&utm_source=Workspace%20Signup&utm_campaign=Website'
 const DEMO_URL = 'https://eazybe.info/demono'
 
 const LANG: Record<string, string> = { en: 'en-US', es: 'es', br: 'pt-BR', tr: 'tr' }
@@ -407,7 +407,7 @@ export function CallingPage({ page, locale, dates }: { page: CallingPageContent;
               ))}
             </ul>
             <div className="aia-ctas">
-              <a href={CHROME_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">{ui.common.startTrial}</a>
+              <a href={SIGNUP_URL} className="btn btn-primary btn-lg">{ui.common.startTrial}</a>
               <a href={DEMO_URL} className="btn btn-outline btn-lg">{ui.common.bookDemo}</a>
             </div>
           </div>
@@ -551,7 +551,7 @@ export function CallingPage({ page, locale, dates }: { page: CallingPageContent;
           <h2>{ui.common.ctaH2}<br /><em>{ui.common.ctaH2Em}</em></h2>
           <p className="sub">{ui.common.ctaSub}</p>
           <div className="ctas">
-            <a href={CHROME_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">{ui.common.startTrial}</a>
+            <a href={SIGNUP_URL} className="btn btn-primary btn-lg">{ui.common.startTrial}</a>
             <a href={DEMO_URL} className="btn btn-outline btn-lg">{ui.common.bookDemo}</a>
           </div>
           <ul className="ch-cta-facts">

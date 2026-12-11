@@ -144,6 +144,7 @@ export default async function SubscriptionPage({
 
           <div style={{ display: 'flex', justifyContent: 'center', gap: 10, marginTop: 28, flexWrap: 'wrap' }}>
             <TrackedChromeStoreLink
+              data-cta-native
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"

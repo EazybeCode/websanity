@@ -5,7 +5,7 @@
     "scarcity": "Cupos de demo limitados"
   },
   "nav": {
-    "startFreeTrial": "Instalar Gratis",
+    "startFreeTrial": "Empieza Gratis",
     "signIn": "Iniciar Sesión",
     "pricing": "Precios",
     "platform": "Plataforma",
@@ -92,7 +92,7 @@
     }
   },
   "cta": {
-    "startFreeTrial": "Instalar Gratis",
+    "startFreeTrial": "Empieza Gratis",
     "bookDemo": "Reservar Demo",
     "contactSales": "Contactar Ventas",
     "learnMore": "Más Información",
@@ -492,7 +492,7 @@
         "headline": "Nunca Pierdas una",
         "headlineHighlight": "Conversación Otra Vez",
         "description": "Haz respaldo automático de todas tus conversaciones de WhatsApp en la nube. Accede a tu historial de chat desde cualquier lugar, en cualquier momento.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -570,7 +570,7 @@
         "headline": "Una Bandeja de Entrada para",
         "headlineHighlight": "Todo Tu Equipo",
         "description": "Colabora en conversaciones de WhatsApp como equipo. Asigna chats, agrega notas y nunca dejes escapar a un cliente.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -648,7 +648,7 @@
         "headline": "Tu CRM, Dentro de",
         "headlineHighlight": "WhatsApp",
         "description": "Deja de cambiar entre aplicaciones. Gestiona contactos, rastrea negocios y cierra ventas directamente desde WhatsApp Web.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -726,7 +726,7 @@
         "headline": "Responde Más Rápido con",
         "headlineHighlight": "Plantillas Inteligentes",
         "description": "Ahorra horas cada día con plantillas de mensajes preconstruidas. Personaliza instantáneamente con variables dinámicas.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -804,7 +804,7 @@
         "headline": "Envía Mensajes en el",
         "headlineHighlight": "Momento Perfecto",
         "description": "Programa mensajes de WhatsApp para enviar en el momento óptimo. Nunca pierdas un seguimiento otra vez.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -882,7 +882,7 @@
         "headline": "Prioriza Chats por",
         "headlineHighlight": "Valor del Negocio",
         "description": "Ve qué conversaciones valen más. Enfócate en oportunidades de alto valor y cierra negocios más grandes.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -960,7 +960,7 @@
         "headline": "Ve Lo Que Tu Equipo Está",
         "headlineHighlight": "Realmente Haciendo",
         "description": "Obtén visibilidad completa de la actividad de tu equipo de ventas en WhatsApp. Entrena efectivamente, mejora el rendimiento.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -1038,7 +1038,7 @@
         "headline": "IA Que Te Ayuda a",
         "headlineHighlight": "Vender Mejor",
         "description": "Obtén sugerencias, resúmenes e insights con IA directamente en WhatsApp. Cierra negocios más rápido con tu asistente de IA.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -1116,7 +1116,7 @@
         "headline": "Integración WhatsApp",
         "headlineHighlight": "de Nivel Empresarial",
         "description": "Conéctate a la API oficial de WhatsApp Business. Envía notificaciones, automatiza flujos de trabajo y escala tus mensajes.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -1194,7 +1194,7 @@
         "headline": "Mantén Tus Chats Personales y",
         "headlineHighlight": "de Trabajo Separados",
         "description": "Usa Eazybe junto con tu WhatsApp personal. Las funciones de negocio solo se activan para contactos de trabajo.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -1272,7 +1272,7 @@
         "headline": "Mensajes Profesionales",
         "headlineHighlight": "Siempre",
         "description": "Crea, gestiona y comparte plantillas de mensaje con tu equipo. Asegura comunicación consistente y profesional.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -1350,7 +1350,7 @@
         "headline": "Alcanza a Miles",
         "headlineHighlight": "Personalmente",
         "description": "Envía mensajes personalizados a miles de contactos a la vez. Marketing que se siente personal, a escala.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "benefits": {
@@ -1433,7 +1433,7 @@
         "headline": "Todo Lo Que Necesitas para",
         "headlineHighlight": "Ganar en WhatsApp",
         "description": "Un conjunto completo de herramientas para convertir WhatsApp en tu canal de ventas más poderoso.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "intro": {
@@ -1614,7 +1614,7 @@
         "headline": "Únete a 30,000+ Equipos",
         "headlineHighlight": "Ganando con WhatsApp",
         "description": "Inicia tu prueba gratuita hoy. Sin tarjeta de crédito necesaria.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo",
         "footnote": "Prueba gratuita de 4 días • Sin tarjeta de crédito"
       }
@@ -1625,7 +1625,7 @@
         "headline": "Todo Lo Que Necesitas para",
         "headlineHighlight": "Ganar en WhatsApp",
         "description": "Un conjunto completo de herramientas para convertir WhatsApp en tu canal de ventas más poderoso.",
-        "primaryCta": "Instalar Gratis",
+        "primaryCta": "Empieza Gratis",
         "secondaryCta": "Reservar Demo"
       },
       "featuredItems": [
@@ -1812,7 +1812,7 @@
       "headline": "Lo Mejor de Ambos",
       "headlineHighlight": "Mundos de WhatsApp",
       "description": "Obtén poder de nivel API mientras mantienes acceso a tu app WhatsApp. Sin compromisos, sin restricciones.",
-      "primaryCta": "Instalar Gratis",
+      "primaryCta": "Empieza Gratis",
       "secondaryCta": "Reservar Demo"
     },
     "benefits": {
@@ -2058,7 +2058,7 @@
       "headline": "¿Listo para Transformar Tu",
       "headlineHighlight": "Flujo de WhatsApp?",
       "description": "Únete a miles de empresas usando Eazybe para integración con {crmName}.",
-      "primaryCta": "Instalar Gratis",
+      "primaryCta": "Empieza Gratis",
       "secondaryCta": "Hablar con Ventas",
       "footnote": "Prueba gratis de 4 días • Sin tarjeta de crédito"
     }
@@ -2332,7 +2332,7 @@
       "swipeHint": "Desliza a la izquierda para ver más",
       "featuresHeader": "Funciones",
       "recommended": "RECOMENDADO",
-      "installFree": "Instalar Gratis",
+      "installFree": "Empieza Gratis",
       "limited": "Limitado",
       "fourDays": "4 Días",
       "sevenDays": "7 Días",
@@ -2424,7 +2424,7 @@
       "badge": "Artículos de Comparación",
       "title": "Comparaciones Detalladas de Plataformas",
       "subtitle": "Artículos a fondo que comparan Eazybe con otras plataformas de CRM de WhatsApp. Toma una decisión informada con nuestro análisis integral.",
-      "installFree": "Instalar Gratis"
+      "installFree": "Empieza Gratis"
     }
   },
   "partner": {
@@ -3107,6 +3107,7 @@
       "terms": "Términos del Servicio",
       "privacy": "Política de Privacidad",
       "msa": "Acuerdo Maestro de Servicio",
+      "dpa": "Anexo de Tratamiento de Datos",
       "languages": "Idiomas",
       "featureTeamInbox": "Bandeja de Entrada del Equipo",
       "featureWhatsappCrm": "WhatsApp CRM",
@@ -3146,6 +3147,7 @@
       "terms": "Términos y Condiciones",
       "privacy": "Política de Privacidad",
       "msa": "MSA",
+      "dpa": "DPA",
       "sitemap": "Mapa del sitio",
       "rss": "Feed RSS",
       "security": "Seguridad",

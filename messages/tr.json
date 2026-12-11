@@ -5,7 +5,7 @@
     "scarcity": "Sınırlı Demo Kontenjanı"
   },
   "nav": {
-    "startFreeTrial": "Ücretsiz Yükle",
+    "startFreeTrial": "Ücretsiz Başla",
     "signIn": "Giriş Yap",
     "pricing": "Fiyatlandırma",
     "platform": "Platform",
@@ -92,7 +92,7 @@
     }
   },
   "cta": {
-    "startFreeTrial": "Ücretsiz Yükle",
+    "startFreeTrial": "Ücretsiz Başla",
     "bookDemo": "Demo Rezervasyonu Yap",
     "contactSales": "Satış ile İletişime Geç",
     "learnMore": "Daha Fazla Bilgi",
@@ -492,7 +492,7 @@
         "headline": "Bir Daha Asla",
         "headlineHighlight": "Konuşma Kaybetmeyin",
         "description": "Tüm WhatsApp konuşmalarınızı otomatik olarak buluta yedekleyin. Sohbet geçmişinize her yerden, her zaman erişin.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -570,7 +570,7 @@
         "headline": "Tüm Ekibiniz İçin",
         "headlineHighlight": "Tek Gelen Kutusu",
         "description": "Ekip olarak WhatsApp konuşmalarında işbirliği yapın. Sohbetleri atayın, notlar ekleyin ve asla bir müşteriyi kaçırmayın.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -648,7 +648,7 @@
         "headline": "CRM'iniz,",
         "headlineHighlight": "WhatsApp İçinde",
         "description": "Uygulamalar arasında geçiş yapmayı bırakın. Kişileri yönetin, anlaşmaları takip edin ve satışları doğrudan WhatsApp Web'den kapatın.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -726,7 +726,7 @@
         "headline": "Akıllı Şablonlarla",
         "headlineHighlight": "Daha Hızlı Yanıtlayın",
         "description": "Önceden oluşturulmuş mesaj şablonları ile her gün saatler kazanın. Dinamik değişkenlerle anında kişiselleştirin.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -804,7 +804,7 @@
         "headline": "Mesajları",
         "headlineHighlight": "Mükemmel Zamanda Gönderin",
         "description": "WhatsApp mesajlarını en uygun zamanda gönderilmek üzere zamanlayın. Bir daha asla takip kaçırmayın.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -882,7 +882,7 @@
         "headline": "Sohbetleri",
         "headlineHighlight": "Anlaşma Değerine Göre Önceliklendirin",
         "description": "Hangi konuşmaların daha değerli olduğunu görün. Yüksek değerli fırsatlara odaklanın ve daha büyük anlaşmalar kapatın.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -960,7 +960,7 @@
         "headline": "Ekibinizin",
         "headlineHighlight": "Gerçekten Ne Yaptığını Görün",
         "description": "Satış ekibinizin WhatsApp aktivitesinin tam görünürlüğünü elde edin. Etkili bir şekilde koçluk yapın, performansı artırın.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -1038,7 +1038,7 @@
         "headline": "Daha İyi Satmanıza",
         "headlineHighlight": "Yardımcı Olan YZ",
         "description": "Doğrudan WhatsApp'ta YZ destekli öneriler, özetler ve içgörüler alın. YZ asistanınızla anlaşmaları daha hızlı kapatın.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -1116,7 +1116,7 @@
         "headline": "Kurumsal Düzey",
         "headlineHighlight": "WhatsApp Entegrasyonu",
         "description": "Resmi WhatsApp Business API'sine bağlanın. Bildirimler gönderin, iş akışlarını otomatikleştirin ve mesajlaşmanızı ölçeklendirin.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -1194,7 +1194,7 @@
         "headline": "Kişisel ve İş",
         "headlineHighlight": "Sohbetlerinizi Ayrı Tutun",
         "description": "Eazybe'yi kişisel WhatsApp'ınızla birlikte kullanın. İş özellikleri yalnızca iş kişileri için etkinleşir.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -1272,7 +1272,7 @@
         "headline": "Her Zaman",
         "headlineHighlight": "Profesyonel Mesajlar",
         "description": "Ekibinizle mesaj şablonları oluşturun, yönetin ve paylaşın. Tutarlı, profesyonel iletişim sağlayın.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -1350,7 +1350,7 @@
         "headline": "Binlere Kişisel Olarak",
         "headlineHighlight": "Ulaşın",
         "description": "Binlerce kişiye aynı anda kişiselleştirilmiş mesajlar gönderin. Kişisel hissettiren, ölçekte pazarlama.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "benefits": {
@@ -1433,7 +1433,7 @@
         "headline": "WhatsApp'ta Kazanmak İçin",
         "headlineHighlight": "İhtiyacınız Olan Her Şey",
         "description": "WhatsApp'ı en güçlü satış kanalınıza dönüştürmek için eksiksiz bir araç seti.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "intro": {
@@ -1614,7 +1614,7 @@
         "headline": "30.000+ Ekibe Katılın",
         "headlineHighlight": "WhatsApp'ta Kazanın",
         "description": "Bugün ücretsiz denemenizi başlatın. Kredi kartı gerekmez.",
-        "primaryCta": "Ücretsiz Yükleyin",
+        "primaryCta": "Ücretsiz Başlayin",
         "secondaryCta": "Demo Rezervasyonu Yap",
         "footnote": "4 günlük ücretsiz deneme • Kredi kartı gerekmez"
       }
@@ -1625,7 +1625,7 @@
         "headline": "WhatsApp'ta Kazanmak İçin",
         "headlineHighlight": "İhtiyacınız Olan Her Şey",
         "description": "WhatsApp'ı en güçlü satış kanalınıza dönüştürmek için eksiksiz bir araç seti.",
-        "primaryCta": "Ücretsiz Yükle",
+        "primaryCta": "Ücretsiz Başla",
         "secondaryCta": "Demo Rezervasyonu Yap"
       },
       "featuredItems": [
@@ -1738,7 +1738,7 @@
       "headline": "Her İki WhatsApp",
       "headlineHighlight": "Dünyasının En İyisi",
       "description": "WhatsApp uygulamanıza erişimi korurken API düzeyinde güç elde edin. Taviz yok, kısıtlama yok.",
-      "primaryCta": "Ücretsiz Yükle",
+      "primaryCta": "Ücretsiz Başla",
       "secondaryCta": "Demo Rezervasyonu Yap"
     },
     "benefits": {
@@ -1984,7 +1984,7 @@
       "headline": "WhatsApp'ınızı Dönüştürmeye",
       "headlineHighlight": "Hazır mısınız?",
       "description": "{crmName} entegrasyonu için Eazybe kullanan binlerce işletmeye katılın.",
-      "primaryCta": "Ücretsiz Yükle",
+      "primaryCta": "Ücretsiz Başla",
       "secondaryCta": "Satış ile Konuş",
       "footnote": "4 günlük ücretsiz deneme • Kredi kartı gerekmez"
     }
@@ -2258,7 +2258,7 @@
       "swipeHint": "Daha fazlasını görmek için sola kaydırın",
       "featuresHeader": "Özellikler",
       "recommended": "ÖNERİLEN",
-      "installFree": "Ücretsiz Yükle",
+      "installFree": "Ücretsiz Başla",
       "limited": "Sınırlı",
       "fourDays": "4 Gün",
       "sevenDays": "7 Gün",
@@ -2350,7 +2350,7 @@
       "badge": "Karşılaştırma Makaleleri",
       "title": "Ayrıntılı Platform Karşılaştırmaları",
       "subtitle": "Eazybe'yi diğer WhatsApp CRM platformlarıyla karşılaştıran derinlemesine makaleler. Kapsamlı analizimizle bilinçli bir karar verin.",
-      "installFree": "Ücretsiz Yükle"
+      "installFree": "Ücretsiz Başla"
     }
   },
   "partner": {
@@ -3033,6 +3033,7 @@
       "terms": "Hizmet Şartları",
       "privacy": "Gizlilik Politikası",
       "msa": "Ana Hizmet Sözleşmesi",
+      "dpa": "Veri İşleme Eki",
       "languages": "Diller",
       "featureTeamInbox": "Ekip Gelen Kutusu",
       "featureWhatsappCrm": "WhatsApp CRM",
@@ -3072,6 +3073,7 @@
       "terms": "Şartlar ve Koşullar",
       "privacy": "Gizlilik Politikası",
       "msa": "MSA",
+      "dpa": "DPA",
       "sitemap": "Site haritası",
       "rss": "RSS Beslemesi",
       "security": "Güvenlik",

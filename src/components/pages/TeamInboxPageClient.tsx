@@ -84,7 +84,7 @@ export function TeamInboxPageClient() {
             Business App — no API required.
           </p>
           <div className="reveal" style={{ display: 'flex', justifyContent: 'center', gap: 10, marginTop: 36, flexWrap: 'wrap' }}>
-            <button onClick={() => openModal('trial')} className="btn btn-primary btn-lg">Install for Free →</button>
+            <button onClick={() => openModal('trial')} className="btn btn-primary btn-lg">Start Free →</button>
             <a href="#features" className="btn btn-outline btn-lg">See Team Inbox</a>
           </div>
           <div
@@ -346,7 +346,7 @@ export function TeamInboxPageClient() {
             automate workflows, and close deals faster.
           </p>
           <div className="ctas reveal">
-            <button onClick={() => openModal('trial')} className="btn btn-primary btn-lg">Install for Free →</button>
+            <button onClick={() => openModal('trial')} className="btn btn-primary btn-lg">Start Free →</button>
             <button onClick={() => openModal('demo')} className="btn btn-outline btn-lg">Book a Demo</button>
           </div>
           <p

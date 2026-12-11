@@ -5,7 +5,7 @@
     "scarcity": "Limited Demo Slots"
   },
   "nav": {
-    "startFreeTrial": "Install for Free",
+    "startFreeTrial": "Start Free",
     "signIn": "Sign In",
     "pricing": "Pricing",
     "platform": "Platform",
@@ -92,7 +92,7 @@
     }
   },
   "cta": {
-    "startFreeTrial": "Install for Free",
+    "startFreeTrial": "Start Free",
     "bookDemo": "Book a Demo",
     "contactSales": "Contact Sales",
     "learnMore": "Learn More",
@@ -205,7 +205,7 @@
           "salesforce": "Salesforce integration",
           "revenueInbox": "Revenue Inbox"
         },
-        "cta": "Install for Free"
+        "cta": "Start Free"
       },
       "scaler": {
         "name": "Scaler",
@@ -221,7 +221,7 @@
           "crmWorkflow": "CRM workflow integration",
           "revOpsAgent": "RevOps Agent"
         },
-        "cta": "Install for Free"
+        "cta": "Start Free"
       },
       "omnis": {
         "name": "Omnis",
@@ -491,7 +491,7 @@
         "headline": "Never Lose a",
         "headlineHighlight": "Conversation Again",
         "description": "Automatically backup all your WhatsApp conversations to the cloud. Access your chat history from anywhere, anytime.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -569,7 +569,7 @@
         "headline": "One Inbox for Your",
         "headlineHighlight": "Entire Team",
         "description": "Collaborate on WhatsApp conversations as a team. Assign chats, add notes, and never let a customer slip through the cracks.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -647,7 +647,7 @@
         "headline": "Your CRM, Inside",
         "headlineHighlight": "WhatsApp",
         "description": "Stop switching between apps. Manage contacts, track deals, and close sales directly from WhatsApp Web.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -725,7 +725,7 @@
         "headline": "Respond Faster with",
         "headlineHighlight": "Smart Templates",
         "description": "Save hours every day with pre-built message templates. Personalize instantly with dynamic variables.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -803,7 +803,7 @@
         "headline": "Send Messages at the",
         "headlineHighlight": "Perfect Time",
         "description": "Schedule WhatsApp messages to send at the optimal time. Never miss a follow-up again.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -881,7 +881,7 @@
         "headline": "Prioritize Chats by",
         "headlineHighlight": "Deal Value",
         "description": "See which conversations are worth the most. Focus on high-value opportunities and close bigger deals.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -959,7 +959,7 @@
         "headline": "See What Your Team is",
         "headlineHighlight": "Really Doing",
         "description": "Get complete visibility into your sales team's WhatsApp activity. Coach effectively, improve performance.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -1037,7 +1037,7 @@
         "headline": "AI That Helps You",
         "headlineHighlight": "Sell Smarter",
         "description": "Get AI-powered suggestions, summaries, and insights right inside WhatsApp. Close deals faster with your AI assistant.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -1115,7 +1115,7 @@
         "headline": "Enterprise-Grade",
         "headlineHighlight": "WhatsApp Integration",
         "description": "Connect to the official WhatsApp Business API. Send notifications, automate workflows, and scale your messaging.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -1193,7 +1193,7 @@
         "headline": "Keep Your Personal and",
         "headlineHighlight": "Business Chats Separate",
         "description": "Use Eazybe alongside your personal WhatsApp. Business features only activate for business contacts.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -1271,7 +1271,7 @@
         "headline": "Professional Messages",
         "headlineHighlight": "Every Time",
         "description": "Create, manage, and share message templates across your team. Ensure consistent, professional communication.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -1349,7 +1349,7 @@
         "headline": "Reach Thousands",
         "headlineHighlight": "Personally",
         "description": "Send personalized messages to thousands of contacts at once. Marketing that feels personal, at scale.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "benefits": {
@@ -1432,7 +1432,7 @@
         "headline": "Everything You Need to",
         "headlineHighlight": "Win on WhatsApp",
         "description": "A complete suite of tools to turn WhatsApp into your most powerful sales channel.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo"
       },
       "intro": {
@@ -1605,7 +1605,7 @@
         "headline": "Start Free,",
         "headlineHighlight": "Scale Affordably",
         "description": "No hidden fees. No credit card required. Cancel anytime.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "View All Plans"
       },
       "cta": {
@@ -1613,7 +1613,7 @@
         "headline": "Join 30,000+ Teams",
         "headlineHighlight": "Winning with WhatsApp",
         "description": "Start your free trial today. No credit card required.",
-        "primaryCta": "Install for Free",
+        "primaryCta": "Start Free",
         "secondaryCta": "Book a Demo",
         "footnote": "Free 4-day trial • No credit card required"
       }
@@ -1645,7 +1645,7 @@
       "headline": "The Best of Both",
       "headlineHighlight": "WhatsApp Worlds",
       "description": "Get API-level power while keeping your WhatsApp app access. No compromises, no restrictions.",
-      "primaryCta": "Install for Free",
+      "primaryCta": "Start Free",
       "secondaryCta": "Book a Demo"
     },
     "benefits": {
@@ -1791,7 +1791,7 @@
       "badge": "Free Trial",
       "headline": "Transform Your WhatsApp Sales",
       "description": "Join 30,000+ users who manage their conversations with Eazybe.",
-      "buttonText": "Install for Free",
+      "buttonText": "Start Free",
       "footnote": "No credit card required",
       "appTitle": "Scan to download the mobile app",
       "appGetItOn": "GET IT ON",
@@ -1891,7 +1891,7 @@
       "headline": "Ready to Transform Your",
       "headlineHighlight": "WhatsApp Workflow?",
       "description": "Join thousands of businesses using Eazybe for {crmName} integration.",
-      "primaryCta": "Install for Free",
+      "primaryCta": "Start Free",
       "secondaryCta": "Talk to Sales",
       "footnote": "4-day free trial • No credit card required"
     }
@@ -2377,7 +2377,7 @@
       "swipeHint": "Swipe left to see more",
       "featuresHeader": "Features",
       "recommended": "RECOMMENDED",
-      "installFree": "Install for Free",
+      "installFree": "Start Free",
       "limited": "Limited",
       "fourDays": "4 Days",
       "sevenDays": "7 Days",
@@ -2469,7 +2469,7 @@
       "badge": "Comparison Articles",
       "title": "Detailed Platform Comparisons",
       "subtitle": "Deep-dive articles comparing Eazybe with other WhatsApp CRM platforms. Make an informed decision with our comprehensive analysis.",
-      "installFree": "Install for Free"
+      "installFree": "Start Free"
     }
   },
   "landingV3": {
@@ -2895,6 +2895,7 @@
       "terms": "Terms of Service",
       "privacy": "Privacy Policy",
       "msa": "Master Service Agreement",
+      "dpa": "Data Processing Addendum",
       "languages": "Languages",
       "featureTeamInbox": "Team Inbox",
       "featureWhatsappCrm": "WhatsApp CRM",
@@ -2934,6 +2935,7 @@
       "terms": "Terms & Conditions",
       "privacy": "Privacy Policy",
       "msa": "MSA",
+      "dpa": "DPA",
       "sitemap": "Sitemap",
       "rss": "RSS Feed",
       "security": "Security",

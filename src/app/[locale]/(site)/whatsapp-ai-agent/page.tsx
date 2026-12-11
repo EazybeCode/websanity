@@ -18,10 +18,10 @@ export function generateStaticParams() {
 }
 
 const SITE_URL = 'https://eazybe.com'
-// Same listing + UTM as CHROME_STORE_WEBSITE_URL (that module is client-only,
-// so the string is repeated here for this server component).
-const CHROME_STORE_URL =
-  'https://chromewebstore.google.com/detail/whatsapp-ai-agents-with-c/aihpfgoknheimieofcfjiobnmddldjeb?utm_medium=Organic&utm_source=website&utm_campaign=eazybe%20workspace'
+// Start Free → web app sign-up (same as SIGNUP_URL in utils/openChromeExtensionStore,
+// repeated here because that module is client-only).
+const SIGNUP_URL =
+  'https://app.eazybe.com/signin?utm_medium=Organic&utm_source=Workspace%20Signup&utm_campaign=Website'
 const DEMO_URL = 'https://eazybe.info/demono'
 // Same dates as the article:published_time / article:modified_time meta tags.
 const PAGE_DATES = pageDates({ page: '/whatsapp-ai-agent' })
@@ -540,7 +540,7 @@ export default async function WhatsappAiAgentPage({
               ))}
             </div>
             <div className="aia-ctas">
-              <a href={CHROME_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">{t.hero.ctaPrimary}</a>
+              <a href={SIGNUP_URL} className="btn btn-primary btn-lg">{t.hero.ctaPrimary}</a>
               <a href={DEMO_URL} className="btn btn-outline btn-lg">{t.hero.ctaSecondary}</a>
             </div>
             <p className="aia-footnote">{t.hero.footnote}</p>
@@ -935,7 +935,7 @@ export default async function WhatsappAiAgentPage({
           </h2>
           <p className="sub">{t.finalCta.body}</p>
           <div className="ctas">
-            <a href={CHROME_STORE_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">{t.finalCta.primary}</a>
+            <a href={SIGNUP_URL} className="btn btn-primary btn-lg">{t.finalCta.primary}</a>
             <a href={DEMO_URL} className="btn btn-outline btn-lg">{t.finalCta.secondary}</a>
           </div>
         </div>

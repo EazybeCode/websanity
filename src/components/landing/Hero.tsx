@@ -1,7 +1,7 @@
 'use client'
 
 import { useTranslations } from 'next-intl'
-import { INSTALL_REDIRECT_URL } from '@/utils/openChromeExtensionStore'
+import { SIGNUP_URL } from '@/utils/openChromeExtensionStore'
 import { useTrialModal } from '@/providers/TrialModalProvider'
 
 export function Hero() {
@@ -63,7 +63,7 @@ export function Hero() {
               {t('ctaBookDemo')}
             </a>
             <a
-              href={INSTALL_REDIRECT_URL}
+              href={SIGNUP_URL}
               onClick={(e) => {
                 e.preventDefault()
                 openModal('trial')

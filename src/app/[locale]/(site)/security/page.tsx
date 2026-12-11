@@ -19,6 +19,8 @@ type Copy = {
   practices: Array<{ title: string; body: string }>
   requestTitle: string
   requestBody: string
+  dpaLead: string
+  dpaLink: string
 }
 
 const COPY: Record<string, Copy> = {
@@ -42,7 +44,9 @@ const COPY: Record<string, Copy> = {
       { title: 'Meta Business Partner', body: 'Eazybe is a verified Meta Business Partner and undergoes regular security audits.' },
     ],
     requestTitle: 'Request compliance documents',
-    requestBody: 'To receive our SOC 2 Type II report, PCI DSS attestation or a data processing agreement, email support@eazybe.com with your company name and the documents you need.',
+    requestBody: 'To receive our SOC 2 Type II report or PCI DSS attestation, email support@eazybe.com with your company name and the documents you need.',
+    dpaLead: 'Our Data Processing Addendum (DPA) is available to read and download: ',
+    dpaLink: 'View the DPA',
   },
   br: {
     title: 'Segurança e Conformidade | Eazybe',
@@ -64,7 +68,9 @@ const COPY: Record<string, Copy> = {
       { title: 'Meta Business Partner', body: 'A Eazybe é Meta Business Partner verificada e passa por auditorias de segurança regulares.' },
     ],
     requestTitle: 'Solicite documentos de conformidade',
-    requestBody: 'Para receber nosso relatório SOC 2 Type II, o atestado PCI DSS ou um acordo de processamento de dados, envie um e-mail para support@eazybe.com com o nome da sua empresa e os documentos de que precisa.',
+    requestBody: 'Para receber nosso relatório SOC 2 Type II ou o atestado PCI DSS, envie um e-mail para support@eazybe.com com o nome da sua empresa e os documentos de que precisa.',
+    dpaLead: 'Nosso Adendo de Processamento de Dados (DPA) está disponível para leitura e download: ',
+    dpaLink: 'Ver o DPA',
   },
   es: {
     title: 'Seguridad y Cumplimiento | Eazybe',
@@ -86,7 +92,9 @@ const COPY: Record<string, Copy> = {
       { title: 'Meta Business Partner', body: 'Eazybe es Meta Business Partner verificado y pasa auditorías de seguridad periódicas.' },
     ],
     requestTitle: 'Solicita documentos de cumplimiento',
-    requestBody: 'Para recibir nuestro informe SOC 2 Type II, la certificación PCI DSS o un acuerdo de tratamiento de datos, escribe a support@eazybe.com con el nombre de tu empresa y los documentos que necesitas.',
+    requestBody: 'Para recibir nuestro informe SOC 2 Type II o la certificación PCI DSS, escribe a support@eazybe.com con el nombre de tu empresa y los documentos que necesitas.',
+    dpaLead: 'Nuestro Anexo de Tratamiento de Datos (DPA) está disponible para leer y descargar: ',
+    dpaLink: 'Ver el DPA',
   },
   tr: {
     title: 'Güvenlik ve Uyumluluk | Eazybe',
@@ -108,7 +116,9 @@ const COPY: Record<string, Copy> = {
       { title: 'Meta Business Partner', body: 'Eazybe onaylı bir Meta Business Partner’dır ve düzenli güvenlik denetimlerinden geçer.' },
     ],
     requestTitle: 'Uyumluluk belgelerini talep edin',
-    requestBody: 'SOC 2 Type II raporumuzu, PCI DSS onayımızı veya veri işleme sözleşmesini almak için şirket adınızı ve ihtiyacınız olan belgeleri belirterek support@eazybe.com adresine e-posta gönderin.',
+    requestBody: 'SOC 2 Type II raporumuzu veya PCI DSS onayımızı almak için şirket adınızı ve ihtiyacınız olan belgeleri belirterek support@eazybe.com adresine e-posta gönderin.',
+    dpaLead: 'Veri İşleme Ekimiz (DPA) okumak ve indirmek için hazır: ',
+    dpaLink: "DPA'yı görüntüle",
   },
 }
 
@@ -186,6 +196,10 @@ export default async function SecurityPage({
             {copy.requestBody.split('support@eazybe.com')[0]}
             <a href="mailto:support@eazybe.com" style={{ color: 'var(--accent-ink)', textDecoration: 'underline' }}>support@eazybe.com</a>
             {copy.requestBody.split('support@eazybe.com')[1]}
+          </p>
+          <p style={{ color: 'var(--ink-3)', fontSize: 16, lineHeight: 1.6 }}>
+            {copy.dpaLead}
+            <a href={`${locale === 'en' ? '' : `/${locale}`}/dpa`} style={{ color: 'var(--accent-ink)', textDecoration: 'underline' }}>{copy.dpaLink}</a>
           </p>
         </div>
       </section>

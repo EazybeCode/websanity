@@ -348,6 +348,8 @@ export function Footer() {
             <span className="footer-baseline-sep">|</span>
             <a href={lh('/msa')}>{t('msa')}</a>
             <span className="footer-baseline-sep">|</span>
+            <a href={lh('/dpa')}>{t('dpa')}</a>
+            <span className="footer-baseline-sep">|</span>
             <a href={lh('/sitemap')}>{t('sitemap')}</a>
             <span className="footer-baseline-sep">|</span>
             <a href={lh('/feeds')}>{t('rss')}</a>

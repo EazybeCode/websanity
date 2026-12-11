@@ -58,6 +58,7 @@ export default function FooterV2() {
             <a href="/privacy">Privacy</a>
             <a href="/terms">Terms</a>
             <a href="/msa">MSA</a>
+            <a href="/dpa">DPA</a>
             <span>© 2026 Eazybe</span>
           </div>
         </div>

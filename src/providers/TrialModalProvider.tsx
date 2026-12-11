@@ -2,6 +2,7 @@
 
 import React, { createContext, useContext, useState, type ReactNode } from 'react'
 import { useLocale } from 'next-intl'
+import { SIGNUP_URL } from '@/utils/openChromeExtensionStore'
 
 export type ModalMode = 'trial' | 'demo'
 
@@ -46,7 +47,13 @@ export const TrialModalProvider: React.FC<{ children: ReactNode }> = ({ children
   const locale = useLocale()
 
   const openModal = (modalMode: ModalMode = 'trial', options?: OpenModalOptions) => {
-    ;(window as any).gtag?.('event', modalMode === 'demo' ? `book_demo_click_${locale}` : `install_free_click_${locale}`)
+    ;(window as any).gtag?.('event', modalMode === 'demo' ? `book_demo_click_${locale}` : `install_free_click_${locale}`, { transport_type: 'beacon' })
+    // Start Free → straight to the web app sign-up (no popup form). Buttons that
+    // pass their own redirectUrl (e.g. agent sections → demo booking) keep the form.
+    if (modalMode === 'trial' && !options?.redirectUrl) {
+      window.location.assign(SIGNUP_URL)
+      return
+    }
     // Rebrandly click beacon — silent GET to the shortlink so the counter
     // increments per Book a Demo click without navigating the user.
     if (modalMode === 'demo' && typeof window !== 'undefined') {

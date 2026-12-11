@@ -185,6 +185,7 @@ export async function getSitemapTree(locale: string): Promise<SitemapNode[]> {
         { label: t('terms'), href: url('/terms') },
         { label: t('privacy'), href: url('/privacy') },
         { label: t('msa'), href: url('/msa') },
+        { label: t('dpa'), href: url('/dpa') },
         { label: tFooter('security'), href: url('/security') },
       ],
     },

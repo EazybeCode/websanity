@@ -31,7 +31,7 @@ export interface WaToolLandingProps {
   cta: { badge: string; h2: string; subtitle: string; primary: string; secondary: string; footnote: string }
 }
 
-const TRIAL_URL = 'https://eazybe.info/6c2a82'
+const TRIAL_URL = 'https://app.eazybe.com/signin?utm_medium=Organic&utm_source=Workspace%20Signup&utm_campaign=Website'
 const DEMO_URL = 'https://eazybe.info/demono'
 
 const CSS = `
@@ -212,7 +212,7 @@ export function WaToolLanding(p: WaToolLandingProps) {
           <h2>{p.cta.h2}</h2>
           <p className="sub">{p.cta.subtitle}</p>
           <div className="ctas">
-            <a href={TRIAL_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-lg">{p.cta.primary}</a>
+            <a href={TRIAL_URL} className="btn btn-primary btn-lg">{p.cta.primary}</a>
             <a href={DEMO_URL} target="_blank" rel="noopener noreferrer" className="btn btn-outline btn-lg">{p.cta.secondary}</a>
           </div>
           <p className="wt-cta-foot">{p.cta.footnote}</p>
