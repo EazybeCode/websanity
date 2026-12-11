@@ -70,12 +70,12 @@ const en: CaseStudiesPageContent = {
       initials: 'LK',
       company: 'Lokmax',
       industry: 'Equipment rental',
-      headline: 'From fragmented chats to a predictable revenue engine',
+      headline: "Stopping WhatsApp Chats Being Copied Into HubSpot",
       summary:
-        'Brazil’s compact machinery rental specialist unified WhatsApp and HubSpot: quotes went from 24–48 hours to under 3, and lease extensions stopped depending on rep memory.',
+        "A Brazilian construction machine rental company keeps its field sellers on the normal WhatsApp app while every chat reaches HubSpot in 3–5 minutes, across 3 teams and 11 users.",
       href: '/case-studies/lokmaxltda',
       country: 'Brazil',
-      stat: { value: '<3h', label: 'quote turnaround, down from 24–48h' },
+      stat: { value: "3–5 min", label: "for each WhatsApp chat to reach HubSpot" },
     },
     {
       initials: 'BH',
@@ -171,12 +171,12 @@ const br: CaseStudiesPageContent = {
       initials: 'LK',
       company: 'Lokmax',
       industry: 'Locação de equipamentos',
-      headline: 'De conversas fragmentadas a um motor de receita previsível',
+      headline: "Parando de copiar conversas do WhatsApp para o HubSpot",
       summary:
-        'A especialista brasileira em locação de máquinas compactas unificou WhatsApp e HubSpot: cotações caíram de 24–48 horas para menos de 3, e as extensões de contrato deixaram de depender da memória do vendedor.',
+        "Uma locadora brasileira de máquinas para obras mantém os vendedores de campo no app normal do WhatsApp, enquanto cada conversa chega ao HubSpot em 3–5 minutos, em 3 equipes e 11 usuários.",
       href: '/case-studies/lokmaxltda',
       country: 'Brasil',
-      stat: { value: '<3h', label: 'para cotar, antes 24–48h' },
+      stat: { value: "3–5 min", label: "para cada conversa chegar ao HubSpot" },
     },
     {
       initials: 'BH',
@@ -272,12 +272,12 @@ const es: CaseStudiesPageContent = {
       initials: 'LK',
       company: 'Lokmax',
       industry: 'Alquiler de equipos',
-      headline: 'De chats fragmentados a un motor de ingresos predecible',
+      headline: "Dejando de copiar chats de WhatsApp a HubSpot",
       summary:
-        'El especialista brasileño en alquiler de maquinaria compacta unificó WhatsApp y HubSpot: las cotizaciones pasaron de 24–48 horas a menos de 3, y las extensiones de contrato dejaron de depender de la memoria del vendedor.',
+        "Una empresa brasileña de alquiler de maquinaria de obra mantiene a sus comerciales de campo en la app normal de WhatsApp, mientras cada chat llega a HubSpot en 3–5 minutos, en 3 equipos y 11 usuarios.",
       href: '/case-studies/lokmaxltda',
       country: 'Brasil',
-      stat: { value: '<3h', label: 'para cotizar, antes 24–48h' },
+      stat: { value: "3–5 min", label: "para que cada chat llegue a HubSpot" },
     },
     {
       initials: 'BH',
@@ -373,12 +373,12 @@ const tr: CaseStudiesPageContent = {
       initials: 'LK',
       company: 'Lokmax',
       industry: 'Ekipman kiralama',
-      headline: 'Dağınık sohbetlerden öngörülebilir bir gelir motoruna',
+      headline: "WhatsApp sohbetlerini HubSpot'a kopyalamaya son",
       summary:
-        "Brezilya'nın kompakt makine kiralama uzmanı WhatsApp ile HubSpot'u birleştirdi: teklif süresi 24–48 saatten 3 saatin altına indi, sözleşme uzatmaları temsilci hafızasına bağlı olmaktan çıktı.",
+        "Brezilyalı bir inşaat makinesi kiralama şirketi, saha temsilcilerini normal WhatsApp uygulamasında tutuyor; her sohbet 3 ekip ve 11 kullanıcıda 3–5 dakikada HubSpot'a ulaşıyor.",
       href: '/case-studies/lokmaxltda',
       country: 'Brezilya',
-      stat: { value: '<3sa', label: 'teklif süresi, önceden 24–48 saat' },
+      stat: { value: "3–5 dk", label: "her sohbetin HubSpot'a ulaşması" },
     },
     {
       initials: 'BH',
