@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useEffect } from 'react'
+import React, { useEffect, useState } from 'react'
 import { decryptParams } from '@/lib/decrypt-params'
 import { StandaloneShell } from '@/components/StandaloneShell'
 
@@ -78,13 +78,43 @@ const getAuthToken = async (workspaceId: string) => {
   return data?.access_token
 }
 
-const getBearerToken = async (authCode: string) => {
+interface MissingHubspotPermission {
+  scope: string
+  explanation?: string
+}
+
+/**
+ * @function readRefusedPermissions
+ * @description Reads the permissions the backend reported as missing when it refused a new HubSpot grant.
+ * Any other answer, including an unreadable one, is not a refusal and keeps the existing flow.
+ * @param {Response} response - Answer of the HubSpot connect request.
+ * @returns {Promise<MissingHubspotPermission[] | null>} Missing permissions, or null when the grant was not refused.
+ */
+const readRefusedPermissions = async (response: Response): Promise<MissingHubspotPermission[] | null> => {
+  const body: unknown = await response.json().catch(() => null)
+  if (typeof body !== "object" || body === null) return null
+  const { result, permissions } = body as { result?: unknown; permissions?: { status?: unknown; missingScopes?: unknown } }
+  if (result !== false || permissions?.status !== "incomplete" || !Array.isArray(permissions.missingScopes)) return null
+  return permissions.missingScopes.filter(
+    (item): item is MissingHubspotPermission => typeof item === "object" && item !== null && typeof (item as MissingHubspotPermission).scope === "string"
+  )
+}
+
+/**
+ * @function getBearerToken
+ * @description Exchanges the HubSpot code through the backend and tells the extension HubSpot is connected.
+ * When the backend refuses the grant for missing permissions, the extension is asked to re-read the
+ * permission status instead and the missing permissions are returned so the page can ask for a retry.
+ * @param {string} authCode - HubSpot authorization code.
+ * @returns {Promise<MissingHubspotPermission[] | null>} Missing permissions when the connect was refused, else null.
+ */
+const getBearerToken = async (authCode: string): Promise<MissingHubspotPermission[] | null> => {
   const workspaceId = localStorage.getItem("workspaceId")
 
   try {
     const authToken = workspaceId ? await getAuthToken(workspaceId) : null
 
-    await fetch(
+    const response = await fetch(
       "https://cerberus.eazybe.com/prod/api/v2/hubspot",
       {
         method: "POST",
@@ -103,11 +133,19 @@ const getBearerToken = async (authCode: string) => {
       }
     )
 
+    const refused = await readRefusedPermissions(response)
+    if (refused) {
+      const extensionId = localStorage.getItem("extensionId")
+      sendMessageToChromeExtension(true, 500, extensionId || undefined, "GET_HUBSPOT_PERMISSIONS")
+      return refused
+    }
+
       ;(window as any).gtag?.("event", "Hubspotintegrated")
       ;(window as any).gtagAW?.("event", "Hubspotintegrated")
       const extensionId = localStorage.getItem("extensionId")
       sendMessageToChromeExtension(true, 500, extensionId || undefined)
       setTimeout(() => { window.close() }, 1000)
+      return null
   } catch (error) {
     console.error("Error during getBearerToken:", error)
     ;(window as any).gtag?.("event", "Hubspotintegrated")
@@ -115,6 +153,7 @@ const getBearerToken = async (authCode: string) => {
     const extensionId = localStorage.getItem("extensionId")
     sendMessageToChromeExtension(true, 500, extensionId || undefined)
     setTimeout(() => { window.close() }, 1000)
+    return null
   }
 }
 
@@ -130,6 +169,8 @@ const buildAuthUrl = () => {
 }
 
 export default function IntegrateHubspotCrmPage() {
+  const [refused, setRefused] = useState<MissingHubspotPermission[] | null>(null)
+
   useEffect(() => {
     const extractParams = async () => {
       const url = new URL(window.location.href)
@@ -165,12 +206,44 @@ export default function IntegrateHubspotCrmPage() {
       }
 
       if (urlParamsObject?.code) {
-        getBearerToken(urlParamsObject.code)
+        const missing = await getBearerToken(urlParamsObject.code)
+        if (missing) setRefused(missing)
       }
     }
 
     extractParams()
   }, [])
+
+  if (refused) {
+    return (
+      <StandaloneShell>
+        <div className="min-h-screen bg-slate-950 flex items-center justify-center px-4">
+          <div className="w-full max-w-lg rounded-2xl bg-white p-6 text-slate-900">
+            <h1 className="text-xl font-semibold">HubSpot was not connected</h1>
+            <p className="mt-2 text-sm text-slate-600">
+              Some required permissions were not granted. Connect again and allow all of these permissions.
+            </p>
+            <ul className="mt-4 space-y-3 text-sm">
+              {refused.map(({ scope, explanation }) => (
+                <li key={scope}>
+                  <code className="break-all font-semibold">{scope}</code>
+                  {explanation && <p className="mt-1 text-slate-600">{explanation}</p>}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 flex justify-end gap-2">
+              <button type="button" className="rounded-lg border border-slate-300 px-4 py-2 text-sm" onClick={() => window.close()}>
+                Close
+              </button>
+              <button type="button" className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white" onClick={() => { window.location.href = buildAuthUrl() }}>
+                Connect again
+              </button>
+            </div>
+          </div>
+        </div>
+      </StandaloneShell>
+    )
+  }
 
   return (
     <StandaloneShell>
