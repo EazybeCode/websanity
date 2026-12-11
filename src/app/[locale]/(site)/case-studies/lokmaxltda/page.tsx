@@ -464,6 +464,7 @@ const CSS = `
 .lkx .lkx-result p.lead { margin: 20px 0 0; font-size: 18px; line-height: 1.6; color: #B4B4BC; }
 .lkx .lkx-result p.lead b { color: #fff; }
 .lkx .lkx-result .lkx-grid-3 { margin-top: 26px; }
+.lkx .lkx-result .lkx-grid-3 .lkx-v { font-size: clamp(28px, 2.8vw, 38px); white-space: nowrap; }
 .lkx .lkx-result .lkx-photo { aspect-ratio: 4 / 5; max-height: 560px; }
 .lkx .lkx-result .lkx-photo img { object-position: 30% 50%; }
 .lkx .lkx-result-note { margin-top: 18px; font-family: var(--f-mono); font-size: 11.5px; color: #6E7384; }
