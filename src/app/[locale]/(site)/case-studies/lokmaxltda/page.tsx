@@ -6,6 +6,7 @@ import { getAlternates } from '@/lib/seo-helpers'
 import { getLokmaxContent, lokmaxHeadline, LOKMAX_BENEFIT_CHAT, LOKMAX_FIELD_CHAT, LOKMAX_INBOX_CHAT } from '@/data/case-study-lokmax'
 import { pageDates, withPageDates, getSanityDocDates } from '@/lib/page-dates'
 import { getCaseStudy } from '@/lib/sanity-queries'
+import { VideoEmbedBlock } from '@/components/blog/VideoEmbedBlock'
 
 // The page design and copy live in code (src/data/case-study-lokmax.ts), from the
 // 10-page Lokmax deck (Dec 2026). A PUBLISHED caseStudy doc with this slug
@@ -22,7 +23,12 @@ const SLUG = '/case-studies/lokmaxltda'
 const SANITY_SLUG = 'lokmaxltda'
 const SITE_URL = 'https://eazybe.com'
 const IMG = '/case-studies/lokmax'
-const SHARE_IMG = `${SITE_URL}${IMG}/lokmax-fleet.webp`
+// Customer story video on the Eazybe YouTube channel (same video on all locales).
+const VIDEO_ID = 'sweM9um-_xA'
+const VIDEO_TITLE = 'How a Brazilian Rental Company Grew Renewals 34% With WhatsApp + HubSpot | Lokmax x Eazybe'
+const VIDEO_THUMB = `https://i.ytimg.com/vi/${VIDEO_ID}/maxresdefault.jpg`
+// Share image: the video thumbnail (1280x720), same as FB Pneu and Jet HR.
+const SHARE_IMG = VIDEO_THUMB
 const HTML_LANG: Record<string, string> = { en: 'en', br: 'pt-BR', es: 'es', tr: 'tr' }
 
 async function baseMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -42,7 +48,7 @@ async function baseMetadata({ params }: { params: Promise<{ locale: string }> })
       title: ogTitle,
       description: ogDescription,
       siteName: 'Eazybe',
-      images: [{ url: SHARE_IMG, width: 788, height: 605, alt: 'Lokmax construction machines in the yard' }],
+      images: [{ url: SHARE_IMG, width: 1280, height: 720, alt: 'Lokmax × Eazybe: every WhatsApp chat synced to HubSpot' }],
     },
     twitter: { card: 'summary_large_image', title: ogTitle, description: ogDescription, images: [SHARE_IMG] },
   }
@@ -151,6 +157,8 @@ const CSS = `
 .landing .v16-brand .lkx-hero .lkx-hero-stat .v { font-family: 'Geist Mono', ui-monospace, monospace; font-size: clamp(30px, 3vw, 40px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; color: #ffffff; }
 .landing .v16-brand .lkx-hero .lkx-hero-stat:first-child .v { color: #7c98ff; }
 .landing .v16-brand .lkx-hero .lkx-hero-stat:last-child .v { color: #2ec27e; }
+.landing .v16-brand .lkx-hero .lkx-video { max-width: 880px; margin: clamp(36px, 5vw, 56px) auto 0; }
+.landing .v16-brand .lkx-hero .lkx-video figcaption { color: rgba(255,255,255,.6); }
 .landing .v16-brand .lkx-hero .lkx-hero-stat .l { margin-top: 10px; font-size: 16px; line-height: 1.45; color: #b4b4bc; }
 .landing .v16-brand .lkx-hero .lkx-video { max-width: 880px; margin: clamp(36px, 5vw, 56px) auto 0; }
 .landing .v16-brand .lkx-hero .lkx-video figcaption { color: rgba(255,255,255,.6); }
@@ -560,6 +568,20 @@ export default async function LokmaxCaseStudyPage({ params }: { params: Promise<
       url: 'https://lokmax.com.br',
       address: { '@type': 'PostalAddress', addressLocality: 'Nova Lima', addressRegion: 'MG', addressCountry: 'BR' },
     },
+    video: { '@id': `${pageUrl}#video` },
+  }
+  const videoSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    '@id': `${pageUrl}#video`,
+    name: VIDEO_TITLE,
+    description: t.meta.description,
+    thumbnailUrl: [VIDEO_THUMB, `https://i.ytimg.com/vi/${VIDEO_ID}/hqdefault.jpg`],
+    uploadDate: '2026-11-30T04:08:30-08:00',
+    duration: 'PT1M24S',
+    // A YouTube watch page is not a media file, so no contentUrl; embedUrl is the player.
+    embedUrl: `https://www.youtube.com/embed/${VIDEO_ID}`,
+    publisher: eazybeOrg,
   }
 
   const left = t.benefits.items.slice(0, 3)
@@ -569,6 +591,7 @@ export default async function LokmaxCaseStudyPage({ params }: { params: Promise<
     <div className="lkx">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
 
       {/* 1. Hero (slide 01) */}
@@ -593,6 +616,9 @@ export default async function LokmaxCaseStudyPage({ params }: { params: Promise<
                 <div className="l">{s.label}</div>
               </div>
             ))}
+          </div>
+          <div className="lkx-video">
+            <VideoEmbedBlock data={{ platform: 'youtube', videoId: VIDEO_ID, title: VIDEO_TITLE }} />
           </div>
         </div>
       </section>
